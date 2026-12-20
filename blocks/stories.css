@@ -93,7 +93,7 @@ margin: 0;
 
 }
 
-@media screen and (min-width: 320px) and (max-width: 344px) {
+@media screen and (max-width: 767px) {
     .stories {
         max-width: 320px;
         gap: 50px;
@@ -140,7 +140,7 @@ margin: 0;
     }
 }
 
-@media screen and (min-width: 545px) and (max-width: 1024px) {
+@media screen and (max-width: 1023px) {
     .stories {
         max-width: 720px;
         gap: 72;
