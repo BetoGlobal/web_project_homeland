@@ -93,59 +93,13 @@ margin: 0;
 
 }
 
-@media screen and (max-width: 767px) {
-    .stories {
-        max-width: 320px;
-        gap: 50px;
-        margin: 0 auto 65px;
-    }
-
-    .stories__content {
-        grid-template-columns: 100%;
-        grid-template-rows: repeat(5, 0fr) 50px;
-        grid-gap: 30px 0;
-
-    }
-
-    .stories__header {
-        font-size: 32px;
-        line-height: 35px;
-    
-    }
-
-    .stories__image {
-        max-width: 320px;
-        max-height: 320px;
-        grid-column: 1;
-        grid-row: 3;
-    }
-
-    .stories__button {
-
-        max-width: 320px;
-        font-size: 14px;
-        grid-row: 6;
-
-    }
-    .stories__link {
-        padding: 0;
-        grid-column: 1;
-        grid-row: 2;
-    }
-
-    .stories__paragraph {
-        max-width: 290px;
-        grid-column: 1;
-        grid-row: 4;
-    }
-}
 
 @media screen and (max-width: 1023px) {
     .stories {
         max-width: 720px;
         gap: 72;
     }
-
+    
     .stories__content {
         grid-template-rows: 90px 1fr repeat(2, 50px);
     }
@@ -178,3 +132,49 @@ margin: 0;
         grid-row: 2 / 5;
     }
 }
+        @media screen and (max-width: 767px) {
+            .stories {
+                max-width: 320px;
+                gap: 50px;
+                margin: 0 auto 65px;
+            }
+        
+            .stories__content {
+                grid-template-columns: 100%;
+                grid-template-rows: repeat(5, 0fr) 50px;
+                grid-gap: 30px 0;
+        
+            }
+        
+            .stories__header {
+                font-size: 32px;
+                line-height: 35px;
+            
+            }
+        
+            .stories__image {
+                max-width: 320px;
+                max-height: 320px;
+                grid-column: 1;
+                grid-row: 3;
+            }
+        
+            .stories__button {
+        
+                max-width: 320px;
+                font-size: 14px;
+                grid-row: 6;
+        
+            }
+            .stories__link {
+                padding: 0;
+                grid-column: 1;
+                grid-row: 2;
+            }
+        
+            .stories__paragraph {
+                max-width: 290px;
+                grid-column: 1;
+                grid-row: 4;
+            }
+        }
